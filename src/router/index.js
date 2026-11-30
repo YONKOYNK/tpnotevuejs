@@ -1,6 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import AccesView from '../views/AccesView.vue'
+import FilmView from '../views/FilmView.vue'
+import SelectionView from '../views/SelectionView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -14,6 +16,16 @@ const router = createRouter({
       path: '/acces',
       name: 'acces',
       component: AccesView,
+    },
+    {
+      path: '/film/:id',
+      name: 'film',
+      component: FilmView,
+    },
+    {
+      path: '/selection',
+      name: 'selection',
+      component: SelectionView,
     },
   ],
 })
