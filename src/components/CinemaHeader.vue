@@ -15,6 +15,7 @@ const nomComplet = computed(() => `${nomSalle.value} ${prenom.value}`)
 
       <nav class="nav">
         <RouterLink to="/">Accueil</RouterLink>
+        <RouterLink to="/acces">Accès au cinéma</RouterLink>
       </nav>
     </div>
   </header>
