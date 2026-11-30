@@ -2,7 +2,7 @@
 import { ref, computed } from 'vue'
 import { RouterLink } from 'vue-router'
 
-const nomSalle = ref('La Praille')
+const nomSalle = ref('La Prille')
 const prenom = ref('Sofiane')
 
 const nomComplet = computed(() => `${nomSalle.value} ${prenom.value}`)
